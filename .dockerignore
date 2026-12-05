@@ -1,0 +1,5 @@
+.env
+.git
+*.pkl
+__pycache__/
+.venv/
